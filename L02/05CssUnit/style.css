@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.abc{
+    /* border: 2px solid black; */
+    /* height: 100px;
+    width: 70px;
+    width: 90vw;
+    height: 80vh; */
+
+    /* width: 100vw;
+    height: 100vh; */
+}
+
+.parent{
+    height: 60vh;
+    width: 60vw;
+    border: 2px solid red;
+}
+
+.child{
+    border: 2px solid green;
+    width: 60%;
+    height: 90%;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+html{
+    font-size: 50px;
+}
+
+p{
+    font-size: 16px;
+   font-size: 1em;
+   font-size: 1rem;
+}
+

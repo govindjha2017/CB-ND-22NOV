@@ -1,0 +1,41 @@
+/* Element selector */
+h1{
+    color: red;
+}
+
+p{
+    color: green;
+}
+
+/* class selector */
+
+.abc{
+    color: brown;
+}
+
+/* id secltor */
+
+#spcl{
+    color: blue;
+}
+
+
+a{
+    color: black;
+}
+
+/* attribute selector */
+
+a[href="https://www.github.com/"]{
+    color: yellow;
+}
+a[href="https://www.github.com/"]{
+    color: green;
+}
+
+/* universal selector */
+
+*{
+    margin: 0;
+    padding: 0;
+}

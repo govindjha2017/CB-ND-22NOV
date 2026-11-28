@@ -1,0 +1,61 @@
+/* p{
+    color: blueviolet;
+}
+
+div p{
+    color: brown;
+}
+
+p.spcl{
+    color: green;
+} */
+
+/* child selctor */
+
+/* ul li{
+    color: magenta;
+} */
+/* 
+ul>li{
+    color: magenta;
+} */
+
+/* #favCity{
+    color: blueviolet;
+}
+
+/* immediate sibling */
+
+/* li#favCity + li{
+    color: magenta;
+} 
+
+li+li{
+    color: brown;
+} */
+
+/* general sibling */
+
+
+
+li#favCity ~ li{
+    color: magenta;
+} 
+
+div#one p.two{
+    color: teal;
+}
+
+
+a:link{
+    color: black;
+}
+a:visited{
+    color: green;
+}
+a:hover{
+    color: yellow;
+}
+a:active{
+    color: red;
+}
