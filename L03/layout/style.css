@@ -1,0 +1,20 @@
+div{
+    border: 2px solid red;
+    height: 100px;
+    width: 200px;
+    display: inline;
+}
+/* span{
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    display: block;
+} */
+
+#abc{
+    border: 2px solid red;
+    height: 100px;
+    width: 120px;
+    /* display: block; */
+    display: inline-block;
+}
