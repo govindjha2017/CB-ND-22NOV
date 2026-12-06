@@ -1,0 +1,37 @@
+.box{
+    height: 80vh;
+    width: 70vw;
+    border: 3px solid red;
+    font-size: 2em;
+    color: red;
+
+    /* background-color: aquamarine; */
+
+   
+    /* background-image: url('https://images.unsplash.com/photo-1487088678257-3a541e6e3922?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'); */
+
+    /* background-size: cover;
+    background-size: contain; */
+    /* background-repeat: no-repeat;
+
+    background-size: cover;
+    background-position: 0px -60px; */
+
+    /* background-image: url('https://images.unsplash.com/photo-1631631480669-535cc43f2327?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D');
+    background-size: cover;
+    background-position: 0px -550px; */
+
+    /* background-image: url('https://plus.unsplash.com/premium_photo-1673306778968-5aab577a7365?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'); */
+    /* background-size: contain; */
+    /* background-repeat: no-repeat; */
+    /* background-size: cover; */
+    /* background-position: 0px -100px; */
+
+    background-image: url('https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320,q_50/lsci/db/PICTURES/CMS/423000/423082.1.png');
+    background-repeat: no-repeat;
+    /* background-size: contain;
+    background-position: 200px 0px; */
+
+    background-size: cover;
+    background-position: 0px -190px;
+}
