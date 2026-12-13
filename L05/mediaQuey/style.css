@@ -1,0 +1,21 @@
+.A, .B , .C ,.D{
+    display: none;
+}
+
+@media(min-width:0px) and (max-width:350px){
+    .D{
+        display: block;
+    }
+}
+
+@media(min-width:351px) and (max-width:500px){
+    .C{
+        display: block;
+    }
+}
+
+@media(min-width:351px) and (max-width:500px){
+    .C{
+        display: block;
+    }
+}
