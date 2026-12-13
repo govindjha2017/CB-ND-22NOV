@@ -1,0 +1,76 @@
+.box{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    position: relative;
+
+    /* animation-name: chnagePos;
+    animation-duration: 2s;
+    animation-fill-mode: forwards; */
+
+    animation-name: anime;
+    animation-duration: 4s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: 3;
+    /* animation-iteration-count: infinite; */
+    animation-direction: alternate;
+    animation-direction: reverse;
+    animation-direction: alternate-reverse;
+
+    animation-timing-function: ease-in;
+    animation-timing-function: ease-out;
+    animation-timing-function: ease-in-out;
+    animation-timing-function: cubic-bezier(0,-1.32, 1, 2.21);
+}
+
+@keyframes chnagePos{
+    /* from{
+        top: 0;
+        left: 0;
+    }
+    to{
+        top: 0;
+        left: 200px;
+    } */
+
+    0%{
+        top: 0;
+        left: 0;
+    }
+    100%{
+        top: 0;
+        left: 200px;
+    }
+}
+
+@keyframes anime{
+    0%{
+        top: 0;
+        left: 0;
+        background-color: blue;
+    }
+    25%{
+        top: 0;
+        left: 300px;
+        background-color: aquamarine;
+        border-radius: 50%;
+    }
+    50%{
+        top: 300px;
+        left: 300px;
+        background-color: blueviolet;
+        border-radius: 0;
+    }
+    75%{
+        top: 300px;
+        left: 0;
+        background-color: brown;
+        border-radius: 50%;
+    }
+    100%{
+        top: 0;
+        left: 0;
+        background-color: greenyellow;
+        border-radius: 0;
+    }
+}

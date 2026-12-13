@@ -1,0 +1,35 @@
+.box{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    margin: 0px auto;
+    transition-duration: 2s;
+    transition-delay: 3s;
+}
+
+.box:hover{
+    /* background-color: black; */
+    
+    /* transform: translateX(200px); */
+    /* transform: translateX(-200px); */
+    /* transform: translateY(150px); */
+    /* transform: translateZ(3000px); */
+
+    /* transform: rotateX(45deg); */
+    /* transform: rotateY(45deg); */
+     /* transform: rotateY(-90deg); */
+
+      /* transform: rotateZ(45deg);
+      transform: rotateZ(-130deg); */
+
+      /* transform: scaleX(1.5); */
+      /* transform: scaleY(1.5); */
+      /* transform: scale(1.4); */
+      /* transform: scaleZ(1.4); */
+
+      /* transform: skewX(45deg); */
+     
+
+    transform: rotate(45deg) translateX(150px)
+
+}
