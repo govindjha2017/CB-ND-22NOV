@@ -1,0 +1,15 @@
+#spcl{
+    /* border: 2px solid red; */
+    width: 50vw;
+    margin: auto;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    border: 3px solid red;
+}
+
+/* .container{
+    display: flex;
+} */
